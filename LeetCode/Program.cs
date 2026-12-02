@@ -2,6 +2,5 @@
 
 Solution sol = new Solution();
 
-
-int[] array2 = { 1, 2 };
-Console.WriteLine(sol.Leetcode1191(array2, 3));
+int[] arr = { 0, 0, 1, 1, 1, 0, 0 };
+Console.WriteLine(sol.Leetcode1004(arr, 0));
